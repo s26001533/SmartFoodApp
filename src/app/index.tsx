@@ -21,7 +21,7 @@ export default function HomeScreen() {
         resizeMode="cover"
       />
 
-      <Text style={styles.title}>Smart Food</Text>
+      <Text style={styles.title}>Smart Food App</Text>
 
       <Text style={styles.subtitle}>
         Plan . Cook . Save
